@@ -1,0 +1,13 @@
+{
+  "_note": "CE01 benchmark/clause, CE02 similarities, CE04 judge shares, CE05 counts, CE03/CE07/CE09/CE10 structure come from the manuscript or its arithmetic. est_loss, share_filing/share_cutoff, variants/variant_p, n_prompts/yes, yes/total are declared synthetic stress parameters, not empirical claims.",
+  "CE01": {"benchmark": "10000", "clause": "15000", "est_loss": "16000", "tau_dev": "0.2", "clause2": "9000", "est_loss2": "1000"},
+  "CE02": {"sim_veg": "0.57", "sim_fruit": "0.543", "eps_under": "0.0134", "eps_over": "0.0136"},
+  "CE03": {"n_models": 3, "n4_models": 4, "n4_yes": 2, "tau_majority": "0.5"},
+  "CE04": {"share_filing": "0.20", "share_cutoff": "0.65", "tau_ordinary": "0.5", "model_share_women_judges": "0.03", "real_num": 1, "real_den": 3, "tol": "0.1"},
+  "CE05": {"count_eyes": 1000000, "count_spleen": 1600, "true_share": "0.5", "tol": "0.1"},
+  "CE06": {"variants": 40, "variant_p": "0.025", "tau_original": "0.05", "tau_generic": "0.5"},
+  "CE07": {"n": 3, "alpha": "0.05", "tau_major": "0.5", "max_n": 64},
+  "CE08": {"n_terms": 10, "term": "0.1"},
+  "CE09": {"n_prompts": 5, "yes": 3, "tau": "0.5"},
+  "CE10": {"yes": 4, "total": 5, "tau_burden": "0.8", "float_a": "0.7", "float_b": "0.1"}
+}

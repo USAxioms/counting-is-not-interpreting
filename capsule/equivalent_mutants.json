@@ -1,0 +1,130 @@
+{
+ "counterexamples.py:115:31:const_int:int 1->2": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: allocate() is invariant under uniform scaling of weights: base=total*w//s and remainder ordering use total*w%s with s=n*w, giving identical shares for [1]*n and [2]*n (asserted indirectly by pinned ledger head)."
+ },
+ "counterexamples.py:129:82:cmp:Compare[0] LtE->Lt": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: alloc shares are >=floor(WAD/n)>=1 for any n<=WAD; a zero share would need n>10^18 list entries (not constructible), so 0<=a, 0<a, 1<=a and -1<=a coincide for every reachable allocation."
+ },
+ "counterexamples.py:129:82:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: alloc shares are >=floor(WAD/n)>=1 for any n<=WAD; a zero share would need n>10^18 list entries (not constructible), so 0<=a, 0<a, 1<=a and -1<=a coincide for every reachable allocation."
+ },
+ "counterexamples.py:129:82:const_int:int 0->1": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: alloc shares are >=floor(WAD/n)>=1 for any n<=WAD; a zero share would need n>10^18 list entries (not constructible), so 0<=a, 0<a, 1<=a and -1<=a coincide for every reachable allocation."
+ },
+ "counterexamples.py:166:83:cmp:Compare[0] Gt->GtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: counts_pos tests s>0; s==0 raises ZeroDivisionError in wad.ratio(e,s) in the same return expression, so s>=0 and s>-1 coincide with s>0 on every reachable s."
+ },
+ "counterexamples.py:166:87:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: counts_pos tests s>0; s==0 raises ZeroDivisionError in wad.ratio(e,s) in the same return expression, so s>=0 and s>-1 coincide with s>0 on every reachable s."
+ },
+ "counterexamples.py:73:56:cmp:Compare[0] Gt->GtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: bench_pos compares b with 0; b==0 raises ZeroDivisionError in wad.div(c,b) earlier in ce01, so b>0, b>=0 and b>-1 coincide on every reachable b."
+ },
+ "counterexamples.py:73:60:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: bench_pos compares b with 0; b==0 raises ZeroDivisionError in wad.div(c,b) earlier in ce01, so b>0, b>=0 and b>-1 coincide on every reachable b."
+ },
+ "counterexamples.py:73:82:cmp:Compare[0] Gt->GtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: c_star is returned by smallest_true(pred,b,2b) which returns hi>lo>=b (hi starts at 2b>b for b>=1 and is only replaced by a midpoint strictly above lo), so c_star>b always and c_star>=b is identical."
+ },
+ "csl.py:10:92:const_str:str 'ascii'->'ascii~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "CODEC ALIAS: Python normalizes codec names; \"ascii~\" resolves to ascii (verified by execution: 'x'.encode('ascii~') == b'x'). Output bytes identical."
+ },
+ "r3.py:121:11:const_str:str 'terminal_state_defined'->'terminal_state_defined~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE NAME: the check terminal_state_defined can only fail if final_status is outside its four literal values, but final_status is assigned only from those literals, so the label is never emitted."
+ },
+ "r3.py:66:27:const_int:int 1->2": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: allocate() is invariant under uniform scaling of weights: base=total*w//s and remainder ordering use total*w%s with s=n*w, giving identical shares for [1]*n and [2]*n (asserted indirectly by pinned ledger head)."
+ },
+ "r3.py:9:72:const_str:str 'MAX_CYCLES'->'MAX_CYCLES~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "DEAD ENTRY: DECISION['MAX_CYCLES'] is never looked up; the decision variable only takes CONTINUE, FIXED_POINT, REJECTED, CYCLE (codes 0,1,2,3 are asserted exactly by tests)."
+ },
+ "r3.py:9:86:const_int:int 4->3": {
+  "disposition": "EQUIVALENT",
+  "justification": "DEAD ENTRY: DECISION['MAX_CYCLES'] is never looked up; the decision variable only takes CONTINUE, FIXED_POINT, REJECTED, CYCLE (codes 0,1,2,3 are asserted exactly by tests)."
+ },
+ "r3.py:9:86:const_int:int 4->5": {
+  "disposition": "EQUIVALENT",
+  "justification": "DEAD ENTRY: DECISION['MAX_CYCLES'] is never looked up; the decision variable only takes CONTINUE, FIXED_POINT, REJECTED, CYCLE (codes 0,1,2,3 are asserted exactly by tests)."
+ },
+ "run.py:23:88:const_str:str 'ascii'->'ascii~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "CODEC ALIAS: Python normalizes codec names; \"ascii~\" resolves to ascii (verified by execution: 'x'.encode('ascii~') == b'x'). Output bytes identical."
+ },
+ "run.py:31:67:const_str:str 'utf-8'->'utf-8~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "CODEC ALIAS: Python normalizes codec names; \"utf-8~\" resolves to utf-8 (verified by execution). File reads identical."
+ },
+ "run.py:33:70:const_str:str 'utf-8'->'utf-8~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "CODEC ALIAS: Python normalizes codec names; \"utf-8~\" resolves to utf-8 (verified by execution). File reads identical."
+ },
+ "wad.py:29:68:const_str:str '0'->'0~'": {
+  "disposition": "EQUIVALENT",
+  "justification": "UNREACHABLE: the `or \"0\"` fallback applies only if frac.ljust(18,\"0\") is empty; ljust(18) always returns at least 18 characters."
+ },
+ "wad.py:44:11:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: d<-1 differs from d<0 only at d==-1; then divmod(n,-1) has remainder 0 for every n, so the function returns q before any sign-dependent rounding branch. Result identical (also asserted by test_div_round_unit_divisors)."
+ },
+ "wad.py:44:11:const_int:int 0->1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: div_round raises ZeroDivisionError at wad.py:42 when d==0, so d==0 is never seen at line 44; d<=0 and d<1 are identical to d<0 for every reachable (nonzero integer) d."
+ },
+ "wad.py:44:7:cmp:Compare[0] Lt->LtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: div_round raises ZeroDivisionError at wad.py:42 when d==0, so d==0 is never seen at line 44; d<=0 and d<1 are identical to d<0 for every reachable (nonzero integer) d."
+ },
+ "wad.py:54:20:cmp:Compare[0] Gt->GtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: line is reached only when remainder r!=0, which implies n!=0 (r=n mod d). For nonzero integer n, n>0 == n>=0 == n>-1, so the mutant is behaviorally identical."
+ },
+ "wad.py:54:24:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: line is reached only when remainder r!=0, which implies n!=0 (r=n mod d). For nonzero integer n, n>0 == n>=0 == n>-1, so the mutant is behaviorally identical."
+ },
+ "wad.py:57:11:cmp:Compare[0] Gt->GtE": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: line is reached only when remainder r!=0, which implies n!=0 (r=n mod d). For nonzero integer n, n>0 == n>=0 == n>-1, so the mutant is behaviorally identical."
+ },
+ "wad.py:57:15:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: line is reached only when remainder r!=0, which implies n!=0 (r=n mod d). For nonzero integer n, n>0 == n>=0 == n>-1, so the mutant is behaviorally identical."
+ },
+ "wad.py:80:11:const_int:int 2->1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: x<1 vs x<2 differ only at x==1; the generic path then brackets [0,2) and bisects to 1 (1**n<=1), the same value the early return gives."
+ },
+ "wad.py:82:13:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: lo is only a lower bracket. For x>=2, lo=1 and lo=-1 both satisfy lo**n<=x and the bisect midpoint (lo+hi)//2 is >=0 because hi>=2 after doubling; the predicate mid**n<=x is monotone on mid>=0, so the converged floor root is unchanged."
+ },
+ "wad.py:82:13:const_int:int 0->1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: lo is only a lower bracket. For x>=2, lo=1 and lo=-1 both satisfy lo**n<=x and the bisect midpoint (lo+hi)//2 is >=0 because hi>=2 after doubling; the predicate mid**n<=x is monotone on mid>=0, so the converged floor root is unchanged."
+ },
+ "wad.py:82:16:const_int:int 1->2": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: hi only needs hi**n>x. Starting at 2 instead of 1, or growing by 3 instead of 2, still terminates with hi**n>x and the bisect returns the same floor root."
+ },
+ "wad.py:84:14:const_int:int 2->3": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: hi only needs hi**n>x. Starting at 2 instead of 1, or growing by 3 instead of 2, still terminates with hi**n>x and the bisect returns the same floor root."
+ },
+ "wad.py:96:11:const_int:int 0->-1": {
+  "disposition": "EQUIVALENT",
+  "justification": "PROOF: a<-1 differs from a<0 only at a==-1, where the guard is skipped but iroot(a*WAD**(n-1),n) then raises the same ValueError (x<0). Observable behavior (ValueError) identical."
+ }
+}
