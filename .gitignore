@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+
+# Virtual environments & package managers
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+node_modules/
+target/
+dist/
+build/
+*.egg-info/
+
+# LaTeX / Overleaf build artifacts (keep .tex, .bib, final PDFs/outputs as needed)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.xdv
+
+# Test, coverage, and mutation caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mutmut-cache
+
+# Editor, IDE, and OS artifacts
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local scratch / temporary run logs
+*.tmp
+*.bak
+*.orig
+tmp/
+temp/
