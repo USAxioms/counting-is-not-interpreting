@@ -1,0 +1,38 @@
+{
+  "identical": true,
+  "runs": [
+    {
+      "cwd": "/home/claude/capsule_out",
+      "digests": {
+        "csl.jsonl": "c24fea79290fce977282a9d07a5fc27e5fd2f48cea3cc744293483292c07ad48",
+        "manifest.json": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3",
+        "results.json": "0ec44758bad71430aec440cb786a2290656d165ffcd32ef105616121e0fc7268"
+      },
+      "out": "/home/claude/capsule_out/run1",
+      "seed": "0",
+      "stdout_sha256": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3"
+    },
+    {
+      "cwd": "/",
+      "digests": {
+        "csl.jsonl": "c24fea79290fce977282a9d07a5fc27e5fd2f48cea3cc744293483292c07ad48",
+        "manifest.json": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3",
+        "results.json": "0ec44758bad71430aec440cb786a2290656d165ffcd32ef105616121e0fc7268"
+      },
+      "out": "/home/claude/capsule_out/run2",
+      "seed": "1",
+      "stdout_sha256": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3"
+    },
+    {
+      "cwd": "/home/claude/capsule_out",
+      "digests": {
+        "csl.jsonl": "c24fea79290fce977282a9d07a5fc27e5fd2f48cea3cc744293483292c07ad48",
+        "manifest.json": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3",
+        "results.json": "0ec44758bad71430aec440cb786a2290656d165ffcd32ef105616121e0fc7268"
+      },
+      "out": "/home/claude/capsule_out/run3",
+      "seed": "424242",
+      "stdout_sha256": "ef6b74ad246b8d209aaf1a347be9c120ab288ad4cdd158178130bbb004c78ef3"
+    }
+  ]
+}
