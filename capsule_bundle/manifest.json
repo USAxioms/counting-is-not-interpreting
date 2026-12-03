@@ -1,0 +1,26 @@
+{
+  "entry_count": 201,
+  "external_inputs_after": {
+    "1.-hacohen-elkin-koren.pdf": "e37f04ed0a1036bda580f37f339058d485a73db9934ecf7bf6ca8814705ec23f"
+  },
+  "external_inputs_before": {
+    "1.-hacohen-elkin-koren.pdf": "e37f04ed0a1036bda580f37f339058d485a73db9934ecf7bf6ca8814705ec23f"
+  },
+  "external_inputs_untouched": true,
+  "inputs": {
+    "counterexamples.py": "e3057715c0d2beb881c9022c990b6cb57621485ce3d727ee7536beea6016dd8d",
+    "csl.py": "85f767c53c4767ae5828c45bad7dfb65f49e8fff9e6ae5fdd4226b925b2925a6",
+    "invariants.py": "aa6e93b23e688c78cf57c5818c6bded7b7e5ef53efa3bcd31b50d6093db86c70",
+    "params.json": "4ebcbc2acf258283d971d002d7882a34cc99ee1c31f0fc5bf7fe8ca58a14e064",
+    "r3.py": "8c8be0a35934af9f2daf0bfab53143b1438335370e5a9046e79aba86e9a1f403",
+    "run.py": "97511b50a64c8f1e1bb9ef7579d5c226c1e544c288e4826016dc97b2df3c06b8",
+    "scenarios.json": "c016f488f913da486c6ec4863f38c2aa7e9a2c5ba638cba60eff68b94939e007",
+    "wad.py": "7d464334566927051c1395e52a65a573fba23636f88bcc1d20bea5a9d7c4dac6"
+  },
+  "ledger_head": "18b0dfec8d7bf3e2de3f9b69058f20cfd2683ff684240fcec8449db6c6712905",
+  "outputs": {
+    "csl.jsonl": "c24fea79290fce977282a9d07a5fc27e5fd2f48cea3cc744293483292c07ad48",
+    "results.json": "0ec44758bad71430aec440cb786a2290656d165ffcd32ef105616121e0fc7268"
+  },
+  "status": "FIXED_POINT"
+}
